@@ -77,12 +77,43 @@ p{max-width:840px}.statement{font-size:clamp(1.55rem,3vw,2.3rem);line-height:1.3
 footer{padding:38px 0;border-top:1px solid var(--line);font-size:.9rem;color:var(--muted)}footer a{color:var(--indigo)}
 @media(max-width:850px){.grid{grid-template-columns:1fr 1fr}.book{grid-template-columns:1fr}nav{display:none}}
 @media(max-width:520px){.grid{grid-template-columns:1fr}.wrap{width:min(100% - 28px,1080px)}}
+/* Book introduction video */
+.book-video{padding:58px 0;background:var(--soft);border-block:1px solid var(--line)}
+.book-video-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,270px);gap:clamp(28px,6vw,72px);align-items:center}
+.book-video h2{margin-bottom:18px}
+.book-video video{width:100%;height:auto;aspect-ratio:9/16;display:block;object-fit:contain;background:#0b1d3d;border:1px solid var(--line);border-radius:12px}
+.book-video figure{margin:0;max-width:270px}
+.book-video figcaption{color:var(--muted);font-size:.86rem;line-height:1.45;margin-top:10px}
+.book-video-links{display:flex;flex-wrap:wrap;align-items:center;gap:14px 23px;margin-top:23px}
+.book-video-links .button{margin-top:0}
+.book-video-contact{color:var(--indigo)}
+@media(max-width:650px){.book-video{padding:40px 0}.book-video-layout{grid-template-columns:1fr;gap:24px}.book-video figure{width:min(100%,270px)}}
 </style>
 </head>
 <body>
 <header><div class="wrap nav"><div class="brand">DAMIANO DRAGONE</div><nav><a href="#governance">Cognitive Governance</a><a href="#backbone">Cognitive Backbone</a><a href="#book">The Book</a><a href="#author">Author</a></nav></div></header>
 <main>
 <section class="hero"><div class="wrap"><div class="eyebrow">AI-Supported Decision-Making in Regulated Environments</div><h1>Cognitive Governance</h1><div class="subtitle">Governing AI-supported decisions, not just AI systems.</div><div class="rule"></div><p class="lead">As Artificial Intelligence increasingly influences how evidence is summarized, interpreted and translated into action, governance can no longer focus only on technology. It must also address the reasoning pathways through which AI-supported outputs influence human judgment and regulated decisions.</p></div></section>
+<section id="book-video" class="book-video" aria-labelledby="book-video-title">
+  <div class="wrap book-video-layout">
+    <div>
+      <div class="eyebrow">Book introduction</div>
+      <h2 id="book-video-title">Watch the book introduction</h2>
+      <p>When AI helps shape a decision, how can teams show where human judgment was exercised? In this short video, Damiano Dragone introduces <cite>Cognitive Governance</cite> and the <strong>Cognitive Backbone</strong>, a framework for reviewing evidence, challenging AI outputs and documenting decisions in regulated environments.</p>
+      <div class="book-video-links">
+        <a class="button" href="https://www.businessexpertpress.com/books/cognitive-governance-ai-supported-decision-making-in-regulated-environments/">View the book at Business Expert Press</a>
+        <a class="book-video-contact" href="mailto:damiano.dragone@dragoneconsulting.eu">Contact Damiano about speaking or in-house training</a>
+      </div>
+    </div>
+    <figure>
+      <video controls playsinline preload="none" poster="cognitive-governance-video-poster.jpg" width="1080" height="1920" aria-label="Cognitive Governance book introduction">
+        <source src="cognitive-governance-introduction.mp4" type="video/mp4">
+        <a href="cognitive-governance-introduction.mp4">Open the book introduction video</a>
+      </video>
+      <figcaption>38 seconds. English with on-screen captions. Narration uses an AI clone of the author’s voice.</figcaption>
+    </figure>
+  </div>
+</section>
 <section id="governance"><div class="wrap"><div class="eyebrow">The governance challenge</div><h2>When intelligence expands, accountability must remain human.</h2><p>AI can summarize evidence, detect patterns, generate hypotheses, rank risks and draft decision narratives. In regulated environments, however, decisions are not owned by algorithms. They remain owned by organizations and by the professionals who exercise judgment within them.</p><p class="statement">Cognitive Governance focuses on preserving the visibility, accountability and defensibility of human judgment as AI becomes part of the decision pathway.</p><p>The issue is broader than whether an AI system is technically controlled. Organizations must also be able to explain how AI-supported outputs were interpreted, challenged and documented — and how they were translated into an accountable human decision.</p></div></section>
 <section id="backbone" class="alt"><div class="wrap"><div class="eyebrow">Decision-governance architecture</div><h2>The Cognitive Backbone</h2><p>The <strong>Cognitive Backbone</strong> is a decision-governance architecture developed to make AI-supported reasoning visible, reviewable, accountable and defensible. It is designed for environments in which analytical intelligence may expand, while professional judgment and decision ownership must remain clear.</p><div class="grid">
 <div class="card"><span>01</span><h3>Human Judgment</h3><p>Keep professional judgment explicit within the decision pathway.</p></div>
