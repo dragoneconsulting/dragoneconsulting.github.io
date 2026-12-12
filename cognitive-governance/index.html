@@ -47,7 +47,8 @@
         "https://www.linkedin.com/in/damianodragone/",
         "https://orcid.org/0009-0003-8787-7170",
         "https://www.businessexpertpress.com/damiano-dragone/",
-        "https://www.amazon.com/author/damianodragone"
+        "https://www.amazon.com/author/damianodragone",
+        "https://www.youtube.com/channel/UC5bka8hLL7izxiGjtDA1sDw"
       ],
       "knowsAbout": [
         "Pharmaceutical Quality",
@@ -217,10 +218,52 @@ footer{padding:38px 0;border-top:1px solid var(--line);font-size:.9rem;color:var
 .book-video-links .button{margin-top:0}
 .book-video-contact{color:var(--indigo)}
 @media(max-width:650px){.book-video{padding:40px 0}.book-video-layout{grid-template-columns:1fr;gap:24px}.book-video figure{width:min(100%,270px)}}
+
+    .menu-toggle{display:none}
+    :focus-visible{outline:3px solid #aa742e;outline-offset:4px}
+    .profile-links{display:flex;flex-wrap:wrap;gap:8px 18px;margin:16px 0}
+    .profile-links a{color:var(--indigo);text-decoration:underline;text-underline-offset:3px}
+    @media(max-width:930px){
+      .nav{position:relative;flex-wrap:wrap;gap:0;min-height:74px}
+      .menu-toggle:not([hidden]){display:flex;align-items:center;gap:9px;padding:12px 14px;background:white;color:var(--indigo);border:1px solid var(--line);border-radius:6px;font:700 15px Arial,sans-serif;cursor:pointer}
+      .menu-toggle::after{content:"";width:13px;height:2px;background:currentColor;box-shadow:0 -4px,0 4px}
+      .nav nav{display:grid;width:100%;background:white}
+      .nav nav a{margin:0;padding:13px 18px;border-top:1px solid var(--line);font-size:16px;color:var(--indigo)}
+      .menu-toggle[aria-expanded="false"]:not([hidden])+nav{display:none}
+      .menu-toggle[aria-expanded="true"]+nav{position:absolute;top:100%;right:0;width:min(100%,360px);max-height:calc(100dvh - 82px);overflow:auto;z-index:15;box-shadow:0 12px 28px #152b5526}
+    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+    .author-actions{display:flex;flex-wrap:wrap;gap:8px 16px}
+    .button{overflow-wrap:anywhere}
+    @media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:850px){
+      .hero{padding:46px 0}
+      section{padding:46px 0}
+      .book-video{padding:24px 0 36px}
+      .book-video-layout{grid-template-columns:1fr;gap:14px}
+      .book-video-layout>div{display:contents}
+      .book-video .eyebrow{order:-3}
+      .book-video h2{order:-2;margin:0;font-size:clamp(1.6rem,6.6vw,2.1rem)}
+      .book-video figure{order:-1;width:min(100%,270px,34svh);justify-self:center}
+      .book-video-links{margin-top:0}
+      .book-video p{margin:4px 0}
+      .book-video-links .button{text-align:center}
+      .grid,.cycle,.step,.book{min-width:0;overflow-wrap:anywhere}
+      .book{gap:26px}
+      .brand{font-size:15px}
+    }
+    @media(max-width:520px){
+      .grid{grid-template-columns:1fr}
+      h1{font-size:clamp(2rem,10vw,2.8rem)}
+      .button{padding-inline:14px}
+      .book-video-links .button{width:100%}
+    }
 </style>
 </head>
 <body>
-<header><div class="wrap nav"><div class="brand">DAMIANO DRAGONE</div><nav><a href="#governance">Cognitive Governance</a><a href="#backbone">Cognitive Backbone</a><a href="#book">The Book</a><a href="#author">Author</a></nav></div></header>
+<header><div class="wrap nav"><div class="brand">DAMIANO DRAGONE</div><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" hidden>Menu</button>
+    <nav id="primary-nav" aria-label="Primary navigation"><a href="#book-video">Video</a><a href="#governance">Cognitive Governance</a><a href="#backbone">Cognitive Backbone</a><a href="#book">The Book</a><a href="#author">Author</a></nav></div></header>
 <main>
 <section class="hero"><div class="wrap"><div class="eyebrow">AI-Supported Decision-Making in Regulated Environments</div><h1>Cognitive Governance</h1><div class="subtitle">Governing AI-supported decisions, not just AI systems.</div><div class="rule"></div><p class="lead">As Artificial Intelligence increasingly influences how evidence is summarized, interpreted and translated into action, governance can no longer focus only on technology. It must also address the reasoning pathways through which AI-supported outputs influence human judgment and regulated decisions.</p></div></section>
 <section id="book-video" class="book-video" aria-labelledby="book-video-title">
@@ -256,7 +299,31 @@ footer{padding:38px 0;border-top:1px solid var(--line);font-size:.9rem;color:var
 </div></div></section>
 <section class="alt"><div class="wrap"><h2 class="eyebrow">A practical principle</h2><div class="quote">If a decision cannot be reconstructed and defended, it is not fully governed.</div></div></section>
 <section id="book"><div class="wrap book"><div><div class="eyebrow">Forthcoming book · Business Expert Press</div><h2>Cognitive Governance</h2><div class="booktitle">AI-Supported Decision-Making in Regulated Environments</div><p>Written for senior leaders across Quality, Regulatory Affairs, Operations, Digital, Data and IT, the book develops an executive framework for integrating AI capabilities into regulated decision-making without weakening professional judgment or human accountability.</p><p><strong>Publication:</strong> 25 February 2027 · <strong>Author:</strong> Damiano Dragone</p><a class="button" href="https://www.businessexpertpress.com/books/cognitive-governance-ai-supported-decision-making-in-regulated-environments/">Official book page — Business Expert Press</a></div><div class="bookbox"><strong>Core focus</strong><p>Pharmaceutical Quality · GxP · AI/GenAI Governance · Human Oversight · Decision Ownership · Decision Traceability · Inspection Defensibility</p></div></div></section>
-<section id="author" class="alt"><div class="wrap"><div class="eyebrow">About the author</div><h2>Damiano Dragone</h2><p><strong>Founder &amp; Principal Advisor, Dragone Consulting</strong></p><p>Damiano Dragone brings more than three decades of experience in Pharmaceutical Quality across multinational pharmaceutical companies and Contract Manufacturing Organizations. His current advisory work connects Pharmaceutical Quality and Compliance with the governance of AI and Generative AI in Quality and GxP environments, with particular attention to human judgment, accountability, evidence, traceability and decision defensibility.</p><a class="button" href="https://dragoneconsulting.eu/">Dragone Consulting</a></div></section>
+<section id="author" class="alt"><div class="wrap"><div class="eyebrow">About the author</div><h2>Damiano Dragone</h2><p><strong>Founder &amp; Principal Advisor, Dragone Consulting</strong></p><p>Damiano Dragone is the creator of the Cognitive Backbone framework and a member of the Ethics Advisory Board of the European IMPACT project.</p><p>Damiano Dragone brings more than three decades of experience in Pharmaceutical Quality across multinational pharmaceutical companies and Contract Manufacturing Organizations. His current advisory work connects Pharmaceutical Quality and Compliance with the governance of AI and Generative AI in Quality and GxP environments, with particular attention to human judgment, accountability, evidence, traceability and decision defensibility.</p><div class="profile-links"><a href="https://www.linkedin.com/in/damianodragone/">LinkedIn</a><a href="https://orcid.org/0009-0003-8787-7170">ORCID</a><a href="https://www.youtube.com/channel/UC5bka8hLL7izxiGjtDA1sDw">YouTube</a><a href="https://www.businessexpertpress.com/damiano-dragone/">BEP author profile</a></div><div class="author-actions"><a class="button" href="https://dragoneconsulting.eu/">Dragone Consulting</a><a class="button" href="mailto:damiano.dragone@dragoneconsulting.eu?subject=Speaking%20or%20training%20enquiry">Discuss a workshop or speaking event</a></div></div></section>
 </main>
 <footer><div class="wrap">© 2026 Damiano Dragone · Cognitive Governance and the Cognitive Backbone · <a href="https://dragoneconsulting.eu/">Dragone Consulting</a></div></footer>
+<script>
+  const toggle = document.querySelector('.menu-toggle');
+  const menu = document.getElementById('primary-nav');
+  toggle.hidden = false;
+  function closeMenu() {
+    toggle.setAttribute('aria-expanded', 'false');
+  }
+  toggle.addEventListener('click', () => {
+    toggle.setAttribute('aria-expanded', String(toggle.getAttribute('aria-expanded') !== 'true'));
+  });
+  document.addEventListener('click', event => {
+    if (!toggle.contains(event.target)) closeMenu();
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+      closeMenu();
+      toggle.focus();
+    }
+  });
+  document.addEventListener('focusin', event => {
+    if (!menu.contains(event.target) && !toggle.contains(event.target)) closeMenu();
+  });
+  window.matchMedia('(max-width:930px)').addEventListener('change', closeMenu);
+</script>
 </body></html>
