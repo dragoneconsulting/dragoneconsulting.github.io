@@ -14,42 +14,170 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Person",
-      "@id": "https://dragoneconsulting.eu/cognitive-governance/#author",
-      "name": "Damiano Dragone",
-      "jobTitle": "Founder & Principal Advisor",
-      "worksFor": {
-        "@type": "Organization",
-        "name": "Dragone Consulting",
-        "url": "https://dragoneconsulting.eu/"
+      "@type": "WebSite",
+      "@id": "https://dragoneconsulting.eu/#website",
+      "name": "Dragone Consulting",
+      "url": "https://dragoneconsulting.eu/",
+      "publisher": {
+        "@id": "https://dragoneconsulting.eu/#organization"
       }
     },
     {
-      "@type": "WebPage",
-      "url": "https://dragoneconsulting.eu/cognitive-governance/",
-      "name": "Cognitive Governance | Damiano Dragone",
-      "author": {
-        "@id": "https://dragoneconsulting.eu/cognitive-governance/#author"
+      "@type": "Organization",
+      "@id": "https://dragoneconsulting.eu/#organization",
+      "name": "Dragone Consulting",
+      "url": "https://dragoneconsulting.eu/",
+      "logo": "https://dragoneconsulting.eu/dragone-consulting-logo.png",
+      "email": "mailto:damiano.dragone@dragoneconsulting.eu",
+      "description": "Independent advisory in Pharmaceutical Quality, GxP Compliance and AI/GenAI Governance.",
+      "founder": {
+        "@id": "https://dragoneconsulting.eu/#damiano-dragone"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://dragoneconsulting.eu/#damiano-dragone",
+      "name": "Damiano Dragone",
+      "jobTitle": "Founder & Principal Advisor",
+      "worksFor": {
+        "@id": "https://dragoneconsulting.eu/#organization"
       },
-      "about": [
-        "Cognitive Governance",
-        "Cognitive Backbone",
-        "AI-supported decision-making",
-        "Pharmaceutical Quality"
+      "url": "https://dragoneconsulting.eu/#about",
+      "sameAs": [
+        "https://www.linkedin.com/in/damianodragone/",
+        "https://orcid.org/0009-0003-8787-7170",
+        "https://www.businessexpertpress.com/damiano-dragone/",
+        "https://www.amazon.com/author/damianodragone"
+      ],
+      "knowsAbout": [
+        "Pharmaceutical Quality",
+        "GxP Compliance",
+        "AI Governance",
+        "Human Oversight",
+        "Decision Accountability",
+        "Decision Ownership",
+        "Decision Defensibility",
+        "Executive Education"
       ]
     },
     {
-      "@type": "Book",
-      "name": "Cognitive Governance: AI-Supported Decision-Making in Regulated Environments",
-      "author": {
-        "@id": "https://dragoneconsulting.eu/cognitive-governance/#author"
+      "@type": "WebPage",
+      "@id": "https://dragoneconsulting.eu/cognitive-governance/#webpage",
+      "url": "https://dragoneconsulting.eu/cognitive-governance/",
+      "name": "Cognitive Governance | Damiano Dragone",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://dragoneconsulting.eu/#website"
       },
       "publisher": {
-        "@type": "Organization",
-        "name": "Business Expert Press"
+        "@id": "https://dragoneconsulting.eu/#organization"
       },
+      "author": {
+        "@id": "https://dragoneconsulting.eu/#damiano-dragone"
+      },
+      "about": [
+        {
+          "@id": "https://dragoneconsulting.eu/cognitive-governance/#governance"
+        },
+        {
+          "@id": "https://dragoneconsulting.eu/cognitive-governance/#backbone"
+        }
+      ],
+      "mentions": [
+        {
+          "@id": "https://dragoneconsulting.eu/cognitive-governance/#book"
+        },
+        {
+          "@id": "https://dragoneconsulting.eu/#organization"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.businessexpertpress.com/#organization",
+      "name": "Business Expert Press",
+      "url": "https://www.businessexpertpress.com/"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://dragoneconsulting.eu/cognitive-governance/#book",
+      "name": "Cognitive Governance: AI-Supported Decision-Making in Regulated Environments",
+      "url": "https://www.businessexpertpress.com/books/cognitive-governance-ai-supported-decision-making-in-regulated-environments/",
+      "author": {
+        "@id": "https://dragoneconsulting.eu/#damiano-dragone"
+      },
+      "publisher": {
+        "@id": "https://www.businessexpertpress.com/#organization"
+      },
+      "inLanguage": "en",
       "datePublished": "2027-02-25",
-      "url": "https://www.businessexpertpress.com/books/cognitive-governance-ai-supported-decision-making-in-regulated-environments/"
+      "about": [
+        {
+          "@id": "https://dragoneconsulting.eu/cognitive-governance/#governance"
+        },
+        {
+          "@id": "https://dragoneconsulting.eu/cognitive-governance/#backbone"
+        }
+      ],
+      "workExample": [
+        {
+          "@id": "https://dragoneconsulting.eu/cognitive-governance/#isbn-9781606499917"
+        },
+        {
+          "@id": "https://dragoneconsulting.eu/cognitive-governance/#isbn-9781606499948"
+        }
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://dragoneconsulting.eu/cognitive-governance/#governance",
+      "name": "Cognitive Governance",
+      "url": "https://dragoneconsulting.eu/cognitive-governance/#governance",
+      "description": "Governance of how people interpret, challenge and document AI outputs when making regulated decisions."
+    },
+    {
+      "@type": [
+        "DefinedTerm",
+        "CreativeWork"
+      ],
+      "@id": "https://dragoneconsulting.eu/cognitive-governance/#backbone",
+      "name": "Cognitive Backbone",
+      "url": "https://dragoneconsulting.eu/cognitive-governance/#backbone",
+      "creator": {
+        "@id": "https://dragoneconsulting.eu/#damiano-dragone"
+      },
+      "description": "A framework for making human judgment, decision ownership and the evidence behind AI-supported decisions traceable and reviewable."
+    },
+    {
+      "@type": "Book",
+      "@id": "https://dragoneconsulting.eu/cognitive-governance/#isbn-9781606499917",
+      "isbn": "9781606499917",
+      "name": "Cognitive Governance: AI-Supported Decision-Making in Regulated Environments",
+      "author": {
+        "@id": "https://dragoneconsulting.eu/#damiano-dragone"
+      },
+      "publisher": {
+        "@id": "https://www.businessexpertpress.com/#organization"
+      },
+      "exampleOfWork": {
+        "@id": "https://dragoneconsulting.eu/cognitive-governance/#book"
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://dragoneconsulting.eu/cognitive-governance/#isbn-9781606499948",
+      "isbn": "9781606499948",
+      "bookFormat": "https://schema.org/EBook",
+      "name": "Cognitive Governance: AI-Supported Decision-Making in Regulated Environments",
+      "author": {
+        "@id": "https://dragoneconsulting.eu/#damiano-dragone"
+      },
+      "publisher": {
+        "@id": "https://www.businessexpertpress.com/#organization"
+      },
+      "exampleOfWork": {
+        "@id": "https://dragoneconsulting.eu/cognitive-governance/#book"
+      }
     }
   ]
 }
