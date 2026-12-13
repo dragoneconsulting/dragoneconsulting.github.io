@@ -216,15 +216,15 @@ footer{padding:38px 0;border-top:1px solid var(--line);font-size:.9rem;color:var
 @media(max-width:520px){.grid{grid-template-columns:1fr}.wrap{width:min(100% - 28px,1080px)}}
 /* Book introduction video */
 .book-video{padding:58px 0;background:var(--soft);border-block:1px solid var(--line)}
-.book-video-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,270px);gap:clamp(28px,6vw,72px);align-items:center}
+.book-video-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,min(39%,clamp(270px,44svh,400px)));gap:clamp(28px,6vw,72px);align-items:center}
 .book-video h2{margin-bottom:18px}
 .book-video video{width:100%;height:auto;aspect-ratio:9/16;display:block;object-fit:contain;background:#0b1d3d;border:1px solid var(--line);border-radius:12px}
-.book-video figure{margin:0;max-width:270px}
+.book-video figure{margin:0;max-width:400px}
 .book-video figcaption{color:var(--muted);font-size:.86rem;line-height:1.45;margin-top:10px}
 .book-video-links{display:flex;flex-wrap:wrap;align-items:center;gap:14px 23px;margin-top:23px}
 .book-video-links .button{margin-top:0}
 .book-video-contact{color:var(--indigo)}
-@media(max-width:650px){.book-video{padding:40px 0}.book-video-layout{grid-template-columns:1fr;gap:24px}.book-video figure{width:min(100%,270px)}}
+@media(max-width:650px){.book-video{padding:40px 0}.book-video-layout{grid-template-columns:1fr;gap:24px}}
 
     .menu-toggle{display:none}
     :focus-visible{outline:3px solid #aa742e;outline-offset:4px}
@@ -252,7 +252,7 @@ footer{padding:38px 0;border-top:1px solid var(--line);font-size:.9rem;color:var
       .book-video-layout>div{display:contents}
       .book-video .eyebrow{order:-3}
       .book-video h2{order:-2;margin:0;font-size:clamp(1.6rem,6.6vw,2.1rem)}
-      .book-video figure{order:-1;width:min(100%,270px,34svh);justify-self:center}
+      .book-video figure{order:-1;width:min(100%,clamp(270px,46svh,400px));justify-self:center}
       .book-video-links{margin-top:0}
       .book-video p{margin:4px 0}
       .book-video-links .button{text-align:center}
