@@ -160,8 +160,7 @@
     }
 </style>
 
-  <script type="application/ld+json">
-{
+  <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -285,7 +284,7 @@
       "@id": "https://dragoneconsulting.eu/#readiness",
       "name": "AI Governance Readiness Assessment",
       "description": "Before introducing AI into a Quality process, identify gaps in existing controls and agree which ones to address first.",
-      "url": "https://dragoneconsulting.eu/#advisory",
+      "url": "https://dragoneconsulting.eu/#readiness",
       "provider": [
         {
           "@id": "https://dragoneconsulting.eu/#organization"
@@ -300,7 +299,7 @@
       "@id": "https://dragoneconsulting.eu/#impact",
       "name": "AI Use Case & Decision Impact Assessment",
       "description": "Map where an AI output could change a decision, who owns that decision and what evidence they need.",
-      "url": "https://dragoneconsulting.eu/#advisory",
+      "url": "https://dragoneconsulting.eu/#impact",
       "provider": [
         {
           "@id": "https://dragoneconsulting.eu/#organization"
@@ -315,7 +314,7 @@
       "@id": "https://dragoneconsulting.eu/#oversight",
       "name": "Human Oversight & Escalation Design",
       "description": "Define what the reviewer must verify, when to pause the process and who can resolve a disagreement.",
-      "url": "https://dragoneconsulting.eu/#advisory",
+      "url": "https://dragoneconsulting.eu/#oversight",
       "provider": [
         {
           "@id": "https://dragoneconsulting.eu/#organization"
@@ -330,7 +329,7 @@
       "@id": "https://dragoneconsulting.eu/#pilot",
       "name": "Governed AI Pilot Advisory",
       "description": "Set criteria for a pilot and review the evidence for continuing, changing or stopping it.",
-      "url": "https://dragoneconsulting.eu/#advisory",
+      "url": "https://dragoneconsulting.eu/#pilot",
       "provider": [
         {
           "@id": "https://dragoneconsulting.eu/#organization"
@@ -345,7 +344,7 @@
       "@id": "https://dragoneconsulting.eu/#defensibility",
       "name": "Decision Defensibility Review",
       "description": "Reconstruct a past decision from its records and identify where the evidence, reasoning or responsibility is unclear.",
-      "url": "https://dragoneconsulting.eu/#advisory",
+      "url": "https://dragoneconsulting.eu/#defensibility",
       "provider": [
         {
           "@id": "https://dragoneconsulting.eu/#organization"
@@ -373,9 +372,27 @@
       }
     }
   ]
-}
-</script>
-</head>
+}</script>
+<style>
+.dc-path{margin:2rem 0 0;padding:1.55rem 1.8rem;border-left:4px solid var(--gold);background:#f4f6fb;border-radius:0 12px 12px 0;color:#17233c}
+.dc-path p,.dc-path h3{margin:0 0 .7rem;max-width:76ch;color:#203452;line-height:1.55}
+.dc-path a,.dc-use a,.dc-case a{color:#254681;text-decoration:underline;text-underline-offset:3px;font-weight:650}
+.dc-use{margin:2.5rem 0 1.8rem;max-width:920px}
+.dc-use h3{font-size:clamp(1.42rem,2.4vw,1.9rem);color:var(--indigo);margin-bottom:1rem}
+.dc-use details{border-top:1px solid #cad3e2;padding:1.1rem 0}
+.dc-use summary{cursor:pointer;display:flex;align-items:center;justify-content:space-between;font-size:1.09rem;line-height:1.45;gap:1.1rem;font-weight:650;color:#1b315b;list-style:none}
+.dc-use summary::-webkit-details-marker{display:none}
+.dc-use summary:after{content:"+";font-size:1.35rem}
+.dc-use details[open] summary:after{content:"−"}
+.dc-use details p{line-height:1.65;max-width:75ch;margin:.8rem 0 0}
+.dc-case{display:flex;flex-direction:column;align-items:flex-start;height:auto}
+.dc-case p{line-height:1.55;margin-bottom:1rem}
+.dc-case a{margin-top:auto;font-size:.95rem;line-height:1.4}
+.dc-case strong{color:#203760}
+.dc-case:target,.dc-use details:target,dt:target{outline:2px solid #b69a57;outline-offset:6px}
+[id]{scroll-margin-top:106px}
+@media(max-width:640px){.dc-path{padding:1.1rem}.dc-use summary{font-size:1rem}}
+</style></head>
 <body>
 <header>
   <div class="wrap nav">
@@ -397,41 +414,21 @@
   <section class="hero">
     <div class="wrap">
       <div class="eyebrow">Pharmaceutical Quality • AI/GenAI Governance • Executive Education</div>
-      <h1>Pharmaceutical Quality & AI/GenAI Governance for Regulated GxP Environments</h1>
+      <h1>Pharmaceutical Quality &amp; AI Governance for GxP Teams</h1>
       <p class="byline">Damiano Dragone · Founder &amp; Principal Advisor · Qualified Person (QP)</p>
       <div class="actions">
-        <a class="btn primary" href="mailto:damiano.dragone@dragoneconsulting.eu">Start a conversation</a>
+        <a class="btn primary" href="#qa-questions">Find the right service</a>
         <a class="btn secondary" href="#training">AI/GenAI Executive Education</a>
       </div>
-      <p class="lead">Dragone Consulting is an independent advisory practice based in Latina, Italy, founded by Damiano Dragone and supporting pharmaceutical, biotech, life sciences and CDMO/CMO organizations, as well as consulting and technology partners.</p>
-      <p class="lead">The practice combines senior Pharmaceutical Quality & GxP expertise with a differentiated focus on the responsible use and governance of AI/GenAI in regulated Quality environments.</p>
-      <p class="tagline">Quality is the foundation. AI/GenAI is the differentiated extension.</p>
-    </div>
-  </section>
-
-  <section id="book-feature" class="book-feature" aria-labelledby="book-feature-title">
-    <div class="wrap book-feature-layout">
-      <div>
-        <div class="eyebrow">Forthcoming book</div>
-        <h2 id="book-feature-title">Cognitive Governance</h2>
-        <p class="book-feature-subtitle">AI-Supported Decision-Making in Regulated Environments</p>
-        <p class="book-feature-meta">Damiano Dragone · Business Expert Press · February 2027</p>
-        <p>How can teams show what evidence they relied on, how they challenged AI outputs and who took responsibility for the final decision? The book introduces the <a href="/cognitive-backbone/">Cognitive Backbone</a>, a framework for making professional judgment traceable in regulated environments.</p>
-        <div class="actions">
-          <a class="btn primary" href="/cognitive-governance/#book-video">Watch the 38-second introduction</a>
-          <a class="btn secondary" href="/cognitive-governance/#book">Explore the book</a>
-        </div>
-      </div>
-      <a href="/cognitive-governance/#book-video" aria-label="Watch the Cognitive Governance book introduction">
-        <img class="book-feature-poster" src="/cognitive-governance/cognitive-governance-video-poster.jpg" width="720" height="1280" alt="Damiano Dragone and the Cognitive Governance book cover" loading="lazy" decoding="async">
-      </a>
+      <p class="lead">Looking for independent AI governance advice for Pharmaceutical Quality? Damiano Dragone works with pharmaceutical, biotech and CDMO leaders evaluating AI initiatives in GxP environments.</p>
+      <p class="lead">Based in Latina, Italy, Damiano provides independent Pharmaceutical Quality advisory and in-house training in English and Italian.</p>
     </div>
   </section>
 
   <section id="advisory">
     <div class="wrap">
       <h2>Independent Advisory</h2>
-      <p class="intro">Senior Quality judgement where regulated work, governance and decisions require clarity, evidence and accountable ownership.</p>
+      <p class="intro">Choose the question closest to your current project.</p>
       <div class="grid">
         <article class="card">
           <h3>Pharmaceutical Quality & GxP Compliance</h3>
@@ -446,18 +443,21 @@
           <p>Independent specialist support for regulated organizations, consulting firms and technology partners requiring senior Pharmaceutical Quality/GxP expertise or a governance layer around AI-supported processes.</p>
         </article>
       </div>
-      <div class="engagements">
+      <div class="dc-use" id="qa-questions"><h3>Where does your Quality team need help with AI?</h3><details id="scope" open><summary>Who can advise our Quality team before we invest in AI?</summary><p>Damiano Dragone offers an independent Quality perspective for pharmaceutical and biotech leaders comparing proposals. An initial discussion can focus on the business decision facing your site and the time available.</p><p><a href="/cognitive-backbone/#independent">Explore independent advisory</a></p></details>
+<details id="partners"><summary>Can we involve both our company and a CDMO?</summary><p>A joint engagement can bring sponsor and manufacturing partner teams together. Please indicate whether you are seeking support for one partnership or a wider network.</p><p><a href="/cognitive-backbone/#partners">Explore partner engagements</a></p></details>
+<details id="learning"><summary>Can we arrange in-house AI governance training in Italian or English?</summary><p>Yes. Tell Damiano who will attend, which language the group works in and how much time you have. He can suggest a format for your management team or a cross-functional group.</p><p><a href="/cognitive-backbone/#teams">Explore training formats</a></p></details>
+</div><div class="engagements">
         <h3>AI governance advisory for pharmaceutical Quality teams</h3>
         <dl>
-          <div><dt>AI Governance Readiness Assessment</dt><dd>Before introducing AI into a Quality process, identify gaps in existing controls and agree which ones to address first.</dd></div>
-          <div><dt>AI Use Case &amp; Decision Impact Assessment</dt><dd>Map where an AI output could change a decision, who owns that decision and what evidence they need.</dd></div>
-          <div><dt>Human Oversight &amp; Escalation Design</dt><dd>Define what the reviewer must verify, when to pause the process and who can resolve a disagreement.</dd></div>
-          <div><dt>Governed AI Pilot Advisory</dt><dd>Set criteria for a pilot and review the evidence for continuing, changing or stopping it.</dd></div>
-          <div><dt>Decision Defensibility Review</dt><dd>Reconstruct a past decision from its records and identify where the evidence, reasoning or responsibility is unclear.</dd></div>
+          <div><dt id="readiness">AI Governance Readiness Assessment</dt><dd>Before introducing AI into a Quality process, identify gaps in existing controls and agree which ones to address first.</dd></div>
+          <div><dt id="impact">AI Use Case &amp; Decision Impact Assessment</dt><dd>Map where an AI output could change a decision, who owns that decision and what evidence they need.</dd></div>
+          <div><dt id="oversight">Human Oversight &amp; Escalation Design</dt><dd>Define what the reviewer must verify, when to pause the process and who can resolve a disagreement.</dd></div>
+          <div><dt id="pilot">Governed AI Pilot Advisory</dt><dd>Set criteria for a pilot and review the evidence for continuing, changing or stopping it.</dd></div>
+          <div><dt id="defensibility">Decision Defensibility Review</dt><dd>Reconstruct a past decision from its records and identify where the evidence, reasoning or responsibility is unclear.</dd></div>
         </dl>
         <div class="actions">
-          <a class="btn primary" href="mailto:damiano.dragone@dragoneconsulting.eu?subject=Pharmaceutical%20Quality%20advisory%20enquiry">Discuss an advisory engagement</a>
-          <a class="btn secondary" href="/cognitive-backbone/#applications">See GxP examples</a>
+          <a class="btn primary" href="mailto:damiano.dragone@dragoneconsulting.eu?subject=Quality%20advisory%20%7C%20Website&amp;body=Decision%20or%20workflow%20to%20discuss%3A%0AWhat%20needs%20to%20be%20resolved%3A%0APreferred%20timing%3A%0A%0APlease%20omit%20confidential%20information.">Discuss an advisory engagement</a>
+          <a class="btn secondary" href="/cognitive-backbone/#applications">Explore GxP services</a>
         </div>
       </div>
     </div>
@@ -468,9 +468,9 @@
       <h2>Executive Education & Training — AI/GenAI for Pharmaceutical Quality & GxP</h2>
       <p class="intro">Practitioner-led learning focused on how professionals use, verify, challenge and govern AI/GenAI when it enters real Pharmaceutical Quality work and regulated decisions.</p>
 
-      <p><strong>AI Governance &amp; Decision Accountability</strong> uses realistic GxP cases to practise reviewing AI outputs, challenging evidence and documenting decisions.</p>
-      <p>Choose one four-hour module or combine five workshops and five operational labs into a 40-hour programme. Damiano Dragone teaches in English and Italian, with in-house training for companies and sessions for universities and business schools.</p>
-      <div class="training-grid">
+      <p><strong id="training-programme">AI Governance &amp; Decision Accountability</strong> uses realistic GxP cases to practise reviewing AI outputs, challenging evidence and documenting decisions.</p>
+      <p>Damiano Dragone teaches in English and Italian, online or in person. Choose a four-hour workshop, an eight-hour workshop and lab pairing, or a full 20-hour level. All ten modules total 40 hours.</p>
+  <div class="actions"><a class="btn primary" href="/ai-governance-training-pharmaceutical-quality.pdf" download="ai-governance-training-pharmaceutical-quality.pdf">Download the training programme (PDF)</a></div><p>Five Cognitive Governance workshops and five operational labs for Pharmaceutical Quality, Operations and GxP teams.</p><div class="training-grid">
         <div class="training-card">
           <h3>AI & GenAI in Pharmaceutical Quality</h3>
           <p>Foundations, responsible use, opportunities, limitations and appropriate-use boundaries in QA and GxP workflows.</p>
@@ -490,9 +490,28 @@
       </div>
 
       <div class="actions">
-        <a class="btn primary" href="faculty-executive-training-overview.pdf">View Faculty & Executive Training Overview</a>
-        <a class="btn secondary" href="mailto:damiano.dragone@dragoneconsulting.eu?subject=In-house%20AI%20governance%20training">Request a tailored training proposal</a>
+        <a class="btn secondary" href="faculty-executive-training-overview.pdf">View Faculty & Executive Training Overview</a>
+        <a class="btn secondary" href="mailto:damiano.dragone@dragoneconsulting.eu?subject=In-house%20AI%20governance%20training%20%7C%20Website&amp;body=Audience%20and%20approximate%20group%20size%3A%0AQuality%20workflow%3A%0ALanguage%20and%20preferred%20timing%3A%0A">Request a tailored training proposal</a>
       </div>
+    </div>
+  </section>
+
+  <section id="book-feature" class="book-feature" aria-labelledby="book-feature-title">
+    <div class="wrap book-feature-layout">
+      <div>
+        <div class="eyebrow">Forthcoming book</div>
+        <h2 id="book-feature-title">Cognitive Governance</h2>
+        <p class="book-feature-subtitle">AI-Supported Decision-Making in Regulated Environments</p>
+        <p class="book-feature-meta">Damiano Dragone · Business Expert Press · February 2027</p>
+        <p>How can teams show what evidence they relied on, how they challenged AI outputs and who took responsibility for the final decision? The book introduces the <a href="/cognitive-backbone/">Cognitive Backbone</a>, a framework for making professional judgment traceable in regulated environments.</p>
+        <div class="actions">
+          <a class="btn primary" href="/cognitive-governance/#book-video">Watch the 38-second introduction</a>
+          <a class="btn secondary" href="/cognitive-governance/#book">Explore the book</a>
+        </div>
+      </div>
+      <a href="/cognitive-governance/#book-video" aria-label="Watch the Cognitive Governance book introduction">
+        <img class="book-feature-poster" src="/cognitive-governance/cognitive-governance-video-poster.jpg" width="720" height="1280" alt="Damiano Dragone and the Cognitive Governance book cover" loading="lazy" decoding="async">
+      </a>
     </div>
   </section>
 
@@ -556,5 +575,5 @@
   });
   window.matchMedia('(max-width:930px)').addEventListener('change', closeMenu);
 </script>
-</body>
+<script>function showDecision(){const item=document.getElementById(location.hash.slice(1));if(item&&item.tagName==='DETAILS')item.open=true}window.addEventListener('hashchange',showDecision);showDecision()</script></body>
 </html>
